@@ -5,13 +5,15 @@ Estas regras valem para todo trabalho feito neste repositório e têm prioridade
 ## Contexto do projeto
 
 - Este repositório é o **portfólio pessoal do Jean Pasquini** (desenvolvedor .NET), publicado via GitHub Pages no domínio **jeanpasquini.me** (arquivo `CNAME`).
-- O site é estático: hoje tudo está em um único `index.html` (HTML + CSS + JS inline), com as seções de apresentação, trajetória, ferramentas, projetos próprios, Lumineed, trabalhos em andamento e contato.
+- O site é estático: `index.html` com o conteúdo, `assets/css/style.css`, `assets/js/main.js` (GSAP + ScrollTrigger e Lenis via CDN) e imagens em `assets/img/`. Seções: apresentação, sobre, trajetória, stack, Lumineed, LinkedIn, neste momento e contato.
 - Toda conversa neste projeto é sobre esse portfólio: conteúdo, visual e evolução dele.
 
 ## Revisão no Chrome ao terminar
 
 - **Sempre que terminar qualquer alteração**, deixe uma aba do Google Chrome aberta na página alterada, para o Jean revisar depois.
-- Como o trabalho fica na `develop` sem push, abra a versão **local** (`index.html` do repositório, ou a página específica que mudou), não o site publicado. Ex.: `Start-Process chrome "<caminho absoluto do arquivo>"`.
+- Use **somente o perfil "Jean" do Chrome** (conta pessoal Hotmail do Jean), que é o diretório de perfil `Default`. Nunca abra em outro perfil (estudante, Roblox, Afiliado, Lumineed, Roberto Pato).
+- Como o trabalho fica na `develop` sem push, abra a versão **local** (`index.html` do repositório, ou a página específica que mudou), não o site publicado. Ex.: `Start-Process chrome -ArgumentList '--profile-directory="Default"', '"<caminho absoluto do arquivo>"'`.
+- Ao usar o Claude in Chrome (extensão) para navegar/pesquisar, também use apenas esse perfil.
 - Se a alteração for em uma seção específica, informe qual seção olhar.
 
 ## Fluxo de branches
